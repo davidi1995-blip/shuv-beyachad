@@ -1,0 +1,18 @@
+{
+  "name": "שוב ביחד",
+  "short_name": "שוב ביחד",
+  "description": "עשר דקות ביום לזוג: שאלה של היום, משחק היכרות, אתגר שבועי ומסע של 30 יום.",
+  "lang": "he",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FFF8F1",
+  "theme_color": "#E2725B",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
